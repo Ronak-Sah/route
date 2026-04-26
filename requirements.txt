@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+python-multipart
+python-jose[cryptography]
+pwdlib[argon2]
+typing-extensions
+pillow
+qrcode
+opencv-python-headless
+numpy
+starlette
+
